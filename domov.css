@@ -1,0 +1,535 @@
+body {
+  margin: 0px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #0a1f44;
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+.kontajner {
+  width: 1180px;
+  max-width: 92%;
+  margin: 0px auto;
+}
+
+.hlavicka-obal {
+  position: sticky;
+  top: 0px;
+  z-index: 999;
+  background-color: #ffffff;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: #b9deff;
+  padding: 18px 0px;
+}
+
+.hlavicka-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo a {
+  color: #0a1f44;
+  text-decoration: none;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+.logo b {
+  color: #1579e6;
+}
+
+.menu a {
+  color: #0d3e7c;
+  text-decoration: none;
+  margin: 0px 18px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.horny-telefon a {
+  background-color: #0d3e7c;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 18px;
+  font-weight: bold;
+  font-size: 14px;
+  border-radius: 3px;
+}
+
+.hero-blok {
+  position: relative;
+  overflow: hidden;
+  background-color: #eaf6ff;
+  color: #0a1f44;
+  padding: 85px 0px;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: #b9deff;
+}
+
+.hero-brazok {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  z-index: 1;
+}
+
+.hero-prekrytie {
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(
+    rgba(255, 255, 255, 0.88),
+    rgba(234, 246, 255, 0.92)
+  );
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  z-index: 2;
+}
+
+.hero-obsah {
+  position: relative;
+  z-index: 3;
+}
+
+.hero-dva-stlpce {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+
+.hero-lavy {
+  width: 34%;
+}
+
+.hero-odznak-box {
+  background-color: #0d3e7c;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #0a1f44;
+  padding: 16px 20px;
+  margin: 0px 0px 15px 0px;
+}
+
+.cislo-odznak {
+  font-size: 28px;
+  font-weight: bold;
+  color: #5baff9;
+}
+
+.text-odznak {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.hero-odznak-box p {
+  margin: 2px 0px 0px 0px;
+  font-size: 13px;
+  color: #eaf6ff;
+}
+
+.hero-volaj-box {
+  background-color: #0a1f44;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #0a1f44;
+  padding: 18px 20px;
+  margin: 20px 0px 0px 0px;
+}
+
+.volaj-label {
+  margin: 0px;
+  font-size: 13px;
+  text-transform: uppercase;
+  color: #b9deff;
+}
+
+.volaj-cislo {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.hero-pravy {
+  width: 62%;
+}
+
+.hero-pravy h1 {
+  font-size: 44px;
+  line-height: 1.2;
+  margin: 0px 0px 20px 0px;
+  color: #0a1f44;
+}
+
+.hero-pravy p {
+  font-size: 18px;
+  color: #0d3e7c;
+  margin: 0px 0px 35px 0px;
+}
+
+.hero-tlacidla {
+  display: flex;
+  gap: 15px;
+}
+
+.tlacidlo-modre {
+  background-color: #0d3e7c;
+  color: #ffffff;
+  padding: 14px 26px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  display: inline-block;
+}
+
+.tlacidlo-obrys {
+  background-color: #ffffff;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #0d3e7c;
+  color: #0d3e7c;
+  padding: 12px 24px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.sekcia-cisla {
+  background-color: #eaf6ff;
+  padding: 50px 0px;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: #b9deff;
+}
+
+.cisla-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cisla-nadpis h2 {
+  margin: 0px 0px 5px 0px;
+  font-size: 30px;
+  color: #0a1f44;
+}
+
+.cisla-nadpis p {
+  margin: 0px;
+  color: #0d3e7c;
+}
+
+.cisla-boxy {
+  display: flex;
+  gap: 60px;
+}
+
+.jeden-pocet {
+  text-align: center;
+  background-color: #ffffff;
+  padding: 25px 45px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #0d3e7c;
+}
+
+.velke-cislo {
+  font-size: 42px;
+  font-weight: bold;
+  color: #0d3e7c;
+  line-height: 1;
+}
+
+.jeden-pocet p {
+  margin: 8px 0px 0px 0px;
+  font-weight: bold;
+  color: #0a1f44;
+  font-size: 14px;
+}
+
+.sekcia-cisla {
+  background-color: #eaf6ff;
+  padding: 50px 0px;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: #b9deff;
+}
+
+.cisla-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cisla-nadpis h2 {
+  margin: 0px 0px 5px 0px;
+  font-size: 30px;
+  color: #0a1f44;
+}
+
+.cisla-nadpis p {
+  margin: 0px;
+  color: #0d3e7c;
+}
+
+.cisla-boxy {
+  display: flex;
+  gap: 60px;
+}
+
+.jeden-pocet {
+  text-align: center;
+  background-color: #ffffff;
+  padding: 25px 45px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #0d3e7c;
+}
+
+.velke-cislo {
+  font-size: 42px;
+  font-weight: bold;
+  color: #0d3e7c;
+  line-height: 1;
+}
+
+.jeden-pocet p {
+  margin: 8px 0px 0px 0px;
+  font-weight: bold;
+  color: #0a1f44;
+  font-size: 14px;
+}
+
+.sekcia-sluzby {
+  padding: 75px 0px;
+  background-color: #ffffff;
+}
+
+.stred-nadpis {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.stred-nadpis h2 {
+  font-size: 34px;
+  margin: 0px 0px 10px 0px;
+  color: #0a1f44;
+}
+
+.podnadpis-velky {
+  font-size: 13px;
+  font-weight: bold;
+  color: #0d3e7c;
+  letter-spacing: 1px;
+  margin: 0px;
+}
+
+.dlazdice-obal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.dlazdica {
+  width: 32%;
+  height: 220px;
+  margin-bottom: 22px;
+  text-decoration: none;
+  display: block;
+  position: relative;
+  overflow: hidden;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #0d3e7c;
+}
+
+.obrazok-karty {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+}
+
+.dlazdica-tmave {
+  background-color: rgba(255, 255, 255, 0.88);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 15px;
+  box-sizing: border-box;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #0d3e7c;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+}
+
+.dlazdica-tmave h3 {
+  color: #0a1f44;
+  font-size: 20px;
+  margin: 0px;
+  letter-spacing: 1px;
+}
+
+.sekacia-preco-my {
+  background-color: #eaf6ff;
+  padding: 80px 0px;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: #b9deff;
+}
+
+.preco-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.preco-lavy {
+  width: 32%;
+}
+
+.preco-lavy h2 {
+  font-size: 32px;
+  margin: 0px 0px 10px 0px;
+  color: #0a1f44;
+  line-height: 1.2;
+}
+
+.modry-podnadpis {
+  color: #0d3e7c;
+  font-weight: bold;
+  font-size: 16px;
+  margin: 0px 0px 20px 0px;
+}
+
+.preco-lavy p {
+  color: #0a1f44;
+  margin-bottom: 25px;
+}
+
+.preco-pravy {
+  width: 64%;
+}
+
+.bod-zoznamu {
+  background-color: #ffffff;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #0d3e7c;
+  padding: 22px 25px;
+  margin-bottom: 18px;
+}
+
+.bod-zoznamu h3 {
+  margin: 0px 0px 8px 0px;
+  font-size: 18px;
+  color: #0a1f44;
+}
+
+.bod-zoznamu p {
+  margin: 0px;
+  font-size: 14px;
+  color: #0d3e7c;
+}
+
+.spodok-webu {
+  background-color: #eaf6ff;
+  color: #0a1f44;
+  padding: 60px 0px 0px 0px;
+  font-size: 14px;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: #b9deff;
+}
+
+.spodok-stlpec {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  padding-bottom: 45px;
+}
+
+.stlpec-spodok {
+  width: 23%;
+}
+
+.stlpec-spodok h4 {
+  color: #0a1f44;
+  font-size: 16px;
+  margin: 0px 0px 18px 0px;
+  border-bottom-width: 2px;
+  border-bottom-style: solid;
+  border-bottom-color: #0d3e7c;
+  padding-bottom: 8px;
+  display: inline-block;
+}
+
+.stlpec-spodok p {
+  margin: 0px 0px 8px 0px;
+  color: #0d3e7c;
+}
+
+.stlpec-spodok a {
+  color: #0d3e7c;
+  text-decoration: none;
+}
+
+.spodok-lista {
+  background-color: #0a1f44;
+  padding: 18px 0px;
+  text-align: center;
+  color: #eaf6ff;
+  font-size: 13px;
+}
+
+.spodok-lista p {
+  margin: 0px;
+}
+
+@media (max-width: 1024px) {
+  .hero-dva-stlpce {
+    flex-direction: column;
+  }
+
+  .hero-lavy {
+    width: 100%;
+  }
+
+  .hero-pravy {
+    width: 100%;
+  }
+
+  .dlazdica {
+    width: 48%;
+  }
+
+  .preco-flex {
+    flex-direction: column;
+  }
+
+  .preco-lavy {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+
+  .preco-pravy {
+    width: 100%;
+  }
+}
