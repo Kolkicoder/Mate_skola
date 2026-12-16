@@ -1,0 +1,59 @@
+body {
+  margin: 0px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #0a1f44;
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+.kontajner {
+  width: 1180px;
+  max-width: 92%;
+  margin: 0px auto;
+}
+
+.hlavicka-obal {
+  position: sticky;
+  top: 0px;
+  z-index: 999;
+  background-color: #ffffff;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: #b9deff;
+  padding: 18px 0px;
+}
+
+.hlavicka-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo a {
+  color: #0a1f44;
+  text-decoration: none;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+.logo b {
+  color: #1579e6;
+}
+
+.menu a {
+  color: #0d3e7c;
+  text-decoration: none;
+  margin: 0px 18px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.horny-telefon a {
+  background-color: #0d3e7c;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 18px;
+  font-weight: bold;
+  font-size: 14px;
+  border-radius: 3px;
+}

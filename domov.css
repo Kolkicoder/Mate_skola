@@ -503,7 +503,7 @@ body {
   margin: 0px;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 768px) {
   .hero-dva-stlpce {
     flex-direction: column;
   }
