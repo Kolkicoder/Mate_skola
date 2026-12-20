@@ -57,3 +57,111 @@ body {
   font-size: 14px;
   border-radius: 3px;
 }
+
+.podstranka-banner {
+  background-color: #0a1f44;
+  color: #ffffff;
+  padding: 55px 0px;
+  text-align: center;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #b9deff;
+}
+
+.podstranka-banner h1 {
+  font-size: 38px;
+  margin: 0px 0px 10px 0px;
+  color: #ffffff;
+}
+
+.podstranka-banner p {
+  font-size: 13px;
+  margin: 0px;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.onas-sekcia {
+  padding: 70px 0px;
+  background-color: #ffffff;
+}
+
+.onas-uvod {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  margin: 0px 0px 65px 0px;
+}
+
+.onas-text {
+  width: 64%;
+}
+
+.onas-text h2 {
+  font-size: 28px;
+  margin: 0px 0px 15px 0px;
+  color: #0a1f44;
+}
+
+.onas-text p {
+  font-size: 14px;
+  color: #0a1f44;
+}
+
+.onas-cisla {
+  width: 32%;
+}
+
+.sicla-karta {
+  background-color: #f5f5f5;
+  border-width: 1px 1px 1px 4px;
+  border-style: solid;
+  border-color: #b9deff;
+  padding: 25px;
+  margin: 0px 0px 20px 0px;
+}
+
+.velke-cislo {
+  font-size: 38px;
+  font-weight: bold;
+  color: #0d3e7c;
+}
+
+.cislo-karta p {
+  font-weight: bold;
+  color: #0a1f44;
+  margin: 5px 0px 0px 0px;
+}
+
+.pilier-sekcia h2 {
+  font-size: 26px;
+  margin: 0px 0px 30px 0px;
+  color: #0a1f44;
+}
+
+.pilier-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.pilier-box {
+  width: 31%;
+  background-color: #f5f5f5;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #b9deff;
+  padding: 25px;
+}
+
+.pilier-box h3 {
+  font-size: 18px;
+  margin: 0px 0px 10px 0px;
+  color: #0a1f44;
+}
+
+.pilier-box p {
+  margin: 0px;
+  font-size: 14px;
+  color: #0a1f44;
+}
