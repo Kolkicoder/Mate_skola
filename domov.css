@@ -83,10 +83,13 @@ body {
 .hero-prekrytie {
   width: 100%;
   height: 100%;
+
+  /* AI */
   background-image: linear-gradient(
     rgba(255, 255, 255, 0.88),
     rgba(234, 246, 255, 0.92)
   );
+
   position: absolute;
   top: 0px;
   left: 0px;
@@ -501,35 +504,4 @@ body {
 
 .spodok-lista p {
   margin: 0px;
-}
-
-@media (max-width: 768px) {
-  .hero-dva-stlpce {
-    flex-direction: column;
-  }
-
-  .hero-lavy {
-    width: 100%;
-  }
-
-  .hero-pravy {
-    width: 100%;
-  }
-
-  .dlazdica {
-    width: 48%;
-  }
-
-  .preco-flex {
-    flex-direction: column;
-  }
-
-  .preco-lavy {
-    width: 100%;
-    margin-bottom: 30px;
-  }
-
-  .preco-pravy {
-    width: 100%;
-  }
 }
