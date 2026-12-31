@@ -57,3 +57,79 @@ body {
   font-size: 14px;
   border-radius: 3px;
 }
+
+.podstranka-banner {
+  background-color: #0a1f44;
+  color: #ffffff;
+  padding: 55px 0px;
+  text-align: center;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #b9deff;
+}
+
+.podstranka-banner h1 {
+  font-size: 38px;
+  margin: 0px 0px 10px 0px;
+  color: #ffffff;
+}
+
+.podstranka-banner p {
+  font-size: 13px;
+  margin: 0px;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.kontakt-sekcia {
+  padding: 70px 0px;
+  background-color: #f9f9f9;
+}
+
+.kontakt-flex {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.kontakt-info {
+  width: 40%;
+  background-color: #ffffff;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #b9deff;
+  padding: 35px;
+}
+
+.kontakt-info h2 {
+  margin: 0px 0px 25px 0px;
+  color: #0d3e7c;
+  font-size: 24px;
+  border-bottom-width: 2px;
+  border-bottom-style: solid;
+  border-bottom-color: #0d3e7c;
+  padding-bottom: 10px;
+}
+
+.udaj-blok {
+  margin: 0px 0px 20px 0px;
+}
+
+.udaj-nadpis {
+  font-size: 13px;
+  color: #0d3e7c;
+  margin: 0px 0px 3px 0px;
+  text-transform: uppercase;
+}
+
+.udaj-blok p {
+  margin: 0px;
+  font-size: 16px;
+  color: #0a1f44;
+}
+
+.udaj-blok a {
+  color: #0a1f44;
+  text-decoration: none;
+  font-weight: bold;
+}
