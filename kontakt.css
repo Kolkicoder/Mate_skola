@@ -133,3 +133,121 @@ body {
   text-decoration: none;
   font-weight: bold;
 }
+
+.kontakt-formular-box {
+  width: 55%;
+  background-color: #ffffff;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #b9deff;
+  padding: 35px;
+}
+
+.kontakt-formular-box h2 {
+  margin: 0px 0px 25px 0px;
+  color: #0d3e7c;
+  font-size: 24px;
+  border-bottom-width: 2px;
+  border-bottom-style: solid;
+  border-bottom-color: #0d3e7c;
+  padding-bottom: 10px;
+}
+
+.pole-riadok {
+  margin: 0px 0px 18px 0px;
+}
+
+.pole-popis {
+  margin: 0px 0px 6px 0px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #0d3e7c;
+}
+
+/* AI */
+.pole-riadok input {
+  width: 100%;
+  padding: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #b9deff;
+  font-size: 14px;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.pole-riadok textarea {
+  width: 100%;
+  padding: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #b9deff;
+  font-size: 14px;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* AI */
+
+.tlacidlo-odoslat {
+  background-color: #0d3e7c;
+  color: #ffffff;
+  border-width: 0px;
+  padding: 14px 28px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.spodok-webu {
+  background-color: #eaf6ff;
+  color: #0a1f44;
+  padding: 60px 0px 0px 0px;
+  font-size: 14px;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: #b9deff;
+}
+
+.spodok-stlpec {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  padding-bottom: 45px;
+}
+
+.stlpec-spodok {
+  width: 23%;
+}
+
+.stlpec-spodok h4 {
+  color: #0a1f44;
+  font-size: 16px;
+  margin: 0px 0px 18px 0px;
+  border-bottom-width: 2px;
+  border-bottom-style: solid;
+  border-bottom-color: #0d3e7c;
+  padding-bottom: 8px;
+  display: inline-block;
+}
+
+.stlpec-spodok p {
+  margin: 0px 0px 8px 0px;
+  color: #0d3e7c;
+}
+
+.stlpec-spodok a {
+  color: #0d3e7c;
+  text-decoration: none;
+}
+
+.spodok-lista {
+  background-color: #0a1f44;
+  padding: 18px 0px;
+  text-align: center;
+  color: #eaf6ff;
+  font-size: 13px;
+}
+
+.spodok-lista p {
+  margin: 0px;
+}
